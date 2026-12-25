@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BST | College FAQ Assistant</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="brand">
+                <div class="logo">BST</div>
+                <div>
+                    <h2>BST FAQ Assistant</h2>
+                    <p><span class="online-dot"></span> Online Student Support</p>
+                </div>
+            </div>
+
+            <button class="clear-btn" id="clearBtn">Clear Chat</button>
+        </header>
+
+        <!-- Chat Messages -->
+        <main class="chat-box" id="chatBox">
+
+            <div class="message bot">
+                <strong>Welcome to Bosscoder School of Technology!</strong>
+                <br><br>
+                Hello! 👋 I'm your BST College FAQ Assistant.
+                <br><br>
+                I can help you with:
+                <ul>
+                    <li>College Information</li>
+                    <li>Admissions and Courses</li>
+                    <li>Academic Information</li>
+                    <li>Campus Facilities</li>
+                    <li>Student Services</li>
+                    <li>Placements and Internships</li>
+                </ul>
+                What would you like to know?
+            </div>
+
+        </main>
+
+        <!-- Quick Replies -->
+        <section class="quick-section">
+            <p>Quick Questions</p>
+
+            <div class="quick-replies">
+                <button data-question="Tell me about BST">About BST</button>
+                <button data-question="Admission process">Admissions</button>
+                <button data-question="Courses and curriculum">Courses</button>
+                <button data-question="Campus facilities">Facilities</button>
+                <button data-question="Hostel facilities">Hostel</button>
+                <button data-question="Placement and internship">Placements</button>
+                <button data-question="College location">Location</button>
+            </div>
+        </section>
+
+        <!-- Input Area -->
+        <form class="input-area" id="chatForm">
+            <input
+                type="text"
+                id="userInput"
+                placeholder="Ask anything about BST..."
+                autocomplete="off"
+                required
+            >
+
+            <button type="submit" class="send-btn">Send ➤</button>
+        </form>
+
+        <footer class="footer">
+            Bosscoder School of Technology | Student Helpdesk
+        </footer>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
